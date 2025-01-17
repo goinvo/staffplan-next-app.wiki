@@ -1,17 +1,23 @@
-Notes for now...
-Archive Project
-Math
-Delete people from project
-
 ## Glossary
+
+**Target Hours**
 
 **Proposed Hours**
 
 **Plan Hours**
+Math...
 
 **Actual Hours**
 
 **Delta Hours**
+
+## Functionality
+
+**Archive project for everyone**
+
+**Deactivated people**
+
+**Delete person from project**
 
 ## Keyboard Shortcuts
 * Navigate to My StaffPlan is `m`
