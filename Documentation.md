@@ -8,7 +8,7 @@ Proposed versus Plan
 Math
 Delete people from project
 
-##Glossary
+## Glossary
 
 **Proposed Hours**
 
@@ -16,4 +16,10 @@ Delete people from project
 
 **Actual Hours**
 
-##Keyboard Shortcuts
+## Keyboard Shortcuts
+* Navigate to My StaffPlan is `m`
+* Navigate to People is `e`
+* Navigate to Projects is `p`
+* Navigate to New Project is `n`
+* To navigate to past weeks is `left arrow`
+* To navigate to future weeks is `right arrow`
