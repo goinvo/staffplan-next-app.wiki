@@ -1,1 +1,1 @@
-Welcome to the staffplan-next-app wiki!
+Welcome to the StaffPlan wiki!
