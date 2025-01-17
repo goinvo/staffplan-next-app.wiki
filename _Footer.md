@@ -1,1 +1,1 @@
-[staffplan@goinvo.com](mailto:staffplan@goinvo.com)
+Feedback & questions: [staffplan@goinvo.com](mailto:staffplan@goinvo.com)
