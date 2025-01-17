@@ -13,7 +13,7 @@ Math...
 
 ## Functionality
 
-**Archive project for everyone**
+**Archive project**
 
 **Deactivated people**
 
