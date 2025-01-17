@@ -1,10 +1,5 @@
 Notes for now...
-
-How does it work?
 Archive Project
-Hours Summary
-Future Plan
-Proposed versus Plan
 Math
 Delete people from project
 
@@ -15,6 +10,8 @@ Delete people from project
 **Plan Hours**
 
 **Actual Hours**
+
+**Delta Hours**
 
 ## Keyboard Shortcuts
 * Navigate to My StaffPlan is `m`
