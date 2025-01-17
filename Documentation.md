@@ -24,5 +24,5 @@ Math...
 * Navigate to People is `e`
 * Navigate to Projects is `p`
 * Navigate to New Project is `n`
-* To navigate to past weeks is `left arrow`
-* To navigate to future weeks is `right arrow`
+* Navigate to past weeks is `left arrow`
+* Navigate to future weeks is `right arrow`
