@@ -11,3 +11,9 @@
 * These people are only assigned/invited to specific projects and do not have company-wide access.
 * They may generally have a finite amount of time they'll be using StaffPlan.
 * Need to consider this against the placeholder topic. Will contractors enter hours? Is it worth it to allow that? Or does the project owner enter a contractors hours into StaffPlan for them?
+
+**Ways to streamline the weekly data entry**
+* How can we make it easier for the week to week data entry of actual hours?
+* Integrate with Slack or Teams to ping each staff with hours for confirmation, or linking back into StaffPlan to edit
+* If no actual data entry for 72 hours, all prior plan (proposed too?) hours will be copied into and saved as Actual hours.
+* End of week email with the plan as a reminder
