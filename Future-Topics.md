@@ -10,7 +10,7 @@
 **Contractor User Type**
 * These people are only assigned/invited to specific projects and do not have company-wide access.
 * They may generally have a finite amount of time they'll be using StaffPlan.
-* Need to consider this against the placeholder topic. Will contractors enter hours? Is it worth it to allow that? Or does the project owner enter a contractors hours into StaffPlan for them?
+* Need to consider this against the placeholder person topic. Will contractors enter hours? Is it worth it to allow that? Or does the project owner enter a contractors hours into StaffPlan for them?
 
 **Ways to streamline the weekly data entry for actual hours**
 * How can we make it easier for the week to week data entry of actual hours?
