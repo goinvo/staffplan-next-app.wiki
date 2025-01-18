@@ -4,7 +4,7 @@
 
 **Proposed Hours**
 
-**Plan Hours**
+**Plan Hours**  
 Math...
 
 **Actual Hours**
