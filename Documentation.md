@@ -1,23 +1,30 @@
 ## Glossary
 
-**Target Hours**
+**Target Hours**  
+.
 
-**Proposed Hours**
+**Proposed Hours**  
+.
 
 **Plan Hours**  
 Math...
 
-**Actual Hours**
+**Actual Hours**  
+.
 
-**Delta Hours**
+**Delta Hours**  
+.
 
 ## Functionality
 
-**Archive project**
+**Archive project**  
+.
 
-**Deactivated people**
+**Deactivated people**  
+.
 
-**Delete person from project**
+**Delete person from project**  
+.
 
 ## Keyboard Shortcuts
 * Navigate to My StaffPlan is `m`
