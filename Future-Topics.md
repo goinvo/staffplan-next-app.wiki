@@ -18,3 +18,4 @@
 * Integrate with Slack or Teams to ping each staff with hours for confirmation, or linking back into StaffPlan to edit
 * If no actual data entry for 72 hours, all prior plan (proposed too?) hours will be copied into and saved as Actual hours.
 * End of week email with the plan as a reminder
+* A 1-click yes to confirm and use the plan hours for actual hours
