@@ -23,10 +23,11 @@ This helps to see if you'll go over- or under-budget.
 .
 
 **Deactivated people**  
-.
+When users are removed from the organization: they will no longer have access to StaffPlan, their Projects and hours will be kept and accessible, be labeled as `Deactivated`, not be able to be added to any future projects or have any future hours from their deactivated date.
 
 **Delete person from project**  
-.
+For removing a person from a project.  
+Only available if the person has no Actual hours on the project.
 
 ## Keyboard Shortcuts
 * Navigate to My StaffPlan is `m`
