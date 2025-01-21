@@ -1,7 +1,7 @@
 ## Glossary
 
 **Target Hours**  
-.
+A static set of hours allotted to the project. Generally used as a budget to stay within for the project.
 
 **Proposed Hours**  
 .
