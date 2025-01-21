@@ -20,7 +20,8 @@ This helps to see if you'll go over- or under-budget.
 ## Functionality
 
 **Archive project**  
-.
+For removing a project from immediate view.  
+Archiving a project will hide it from the `Projects` list as well as from every persons My StaffPlan that was added to the project. Archived projects can still be discovered through the `Show archived projects` link at the bottom of `Projects` and viewed.
 
 **Deactivated people**  
 When users are removed from the organization: they will no longer have access to StaffPlan, their Projects and hours will be kept and accessible, be labeled as `Deactivated`, not be able to be added to any future projects or have any future hours from their deactivated date.
