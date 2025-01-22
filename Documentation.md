@@ -14,7 +14,7 @@ When displayed as a total number it is a blend of Actual hours from the past and
 Hours that have been devoted to the project/assignment.
 
 **Delta Hours**  
-Gap of Plan + Actual hours from the Target hours.  
+The difference of Plan + Actual hours from the Target hours.  
 This helps to see if you'll go over- or under-budget.
 
 ## Functionality
