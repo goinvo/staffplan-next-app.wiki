@@ -28,7 +28,7 @@ When users are removed from the organization: they will no longer have access to
 
 **Delete person from project**  
 For removing a person from a project.  
-Only available if the person has no Actual hours on the project.
+Only available if the person has 0 Actual hours on the project.
 
 ## Keyboard Shortcuts
 * Navigate to My StaffPlan is `m`
