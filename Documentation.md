@@ -28,7 +28,7 @@ Archiving a project will hide it from the `Projects` list as well as from every 
 **Deactivated people**  
 When users are removed from the organization: they will no longer have access to StaffPlan, their Projects and hours will be kept and accessible, be labeled as `Deactivated`, not be able to be added to any future projects or have any future hours from their deactivated date. To see all deactivated users, there is a `Show deactivated people` link at the bottom of the `People` screen to display them.
 
-Hours in the past for deactivated people are still editable, but hours are not editable after their deactivation date.
+Hours in the past for deactivated people are still editable, but hours after their deactivation date are not editable.
 
 **Delete person from project**  
 For removing a person from a project.  
