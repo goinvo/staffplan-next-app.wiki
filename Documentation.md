@@ -26,10 +26,13 @@ A week starts on Monday and ends on Sunday.
 Whenever month totals are displayed (ex. CSV export of a project), those are the sum of all the weeks where a Monday falls on that month. For example, the week of 31.Mar.2025 (a Monday) to 6.Apr.2025 (a Sunday) will have that weeks totals added to March.
 
 ## Functionality
-
 **Archive project**  
-For removing a project from immediate view.  
-Archiving a project will hide it from the `Projects` list as well as from every persons My StaffPlan that was added to the project. Archived projects can still be discovered through the `Show archived projects` link at the bottom of `Projects` and viewed.
+For removing a project from the entire organization.  
+Archiving a project will hide it from the `Projects` list as well as from every persons My StaffPlan that was assigned to the project. Archived projects can still be discovered through the `Show archived projects` link at the bottom of `Projects` and viewed.
+
+**Hide project from My StaffPlan**  
+If there are projects you no longer want to see in your My StaffPlan view (ex. you're no longer working on it), then hiding them will get them out of your view. This does not impact anyone else's access to that project.  
+The total hours at the top of your My StaffPlan will still contain hours from any hidden projects for full transparency. And at the bottom of your My StaffPlan you can see the hours that hidden projects contribute to your totals.
 
 **Deactivated people**  
 When users are removed from the organization: they will no longer have access to StaffPlan, their Projects and hours will be kept and accessible, be labeled as `Deactivated`, not be able to be added to any future projects or have any future hours from their deactivated date. To see all deactivated users, there is a `Show deactivated people` link at the bottom of the `People` screen to display them.
