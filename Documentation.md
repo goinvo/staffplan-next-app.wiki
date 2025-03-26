@@ -19,7 +19,7 @@ Hours that have been devoted to the project/assignment.
 The difference of Plan + Actual hours from the Target hours.  
 This helps to see if you'll go over- or under-budget.
 
-**Month Totals**
+**Month Totals**  
 Whenever month totals are displayed (ex. CSV export of a project), those are the sum of all the weeks where a Monday falls on that month. For example, the week of 31.Mar.2025 (a Monday) to 6.Apr.2025 (a Sunday) will have that weeks totals added to March.  
 The week starts on a Monday and goes to Sunday.
 
