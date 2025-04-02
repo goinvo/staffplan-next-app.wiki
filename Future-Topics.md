@@ -8,7 +8,7 @@
 * Part 2: We can assign a specific hourly rate for each staff.
 * Part 3: How good are we at charging for total workable hours in a year? What's the percentage (good/bad)?
 
-**Contractor User Type**
+**Contractor User Type**  
 * These people are only assigned/invited to specific projects and do not have company-wide access.
 * They may generally have a finite amount of time they'll be using StaffPlan.
 * Need to consider this against the placeholder person topic. Will contractors enter hours? Is it worth it to allow that? Or does the project owner enter a contractors hours into StaffPlan for them?
