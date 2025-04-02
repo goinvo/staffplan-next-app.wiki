@@ -13,13 +13,13 @@
 * They may generally have a finite amount of time they'll be using StaffPlan.
 * Need to consider this against the placeholder person topic. Will contractors enter hours? Is it worth it to allow that? Or does the project owner enter a contractors hours into StaffPlan for them?
 
-**Ways to streamline the weekly data entry for actual hours**
+**Ways to streamline the weekly data entry for actual hours**  
 * How can we make it easier for the week to week data entry of actual hours?
 * Integrate with Slack or Teams to ping each staff with hours for confirmation, or linking back into StaffPlan to edit
 * If no actual data entry for 72 hours, all prior plan (proposed too?) hours will be copied into and saved as Actual hours.
 * End of week email with the plan as a reminder
 * A 1-click yes to confirm and use the plan hours for actual hours
 
-**List People within Projects screen**
+**List People within Projects screen**  
 TBD. Some view for seeing the people that are assigned to a project on the Projects screen. Unsure if we just want the list of people or more details like their hours on a week by week basis for each project.  
 This feature needs more discovery to determine its usefulness.
