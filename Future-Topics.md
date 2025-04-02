@@ -20,6 +20,9 @@
 * End of week email with the plan as a reminder
 * A 1-click yes to confirm and use the plan hours for actual hours
 
+**Suggesting People for New Projects**  
+A new individual project screen is currently a blank canvas (no assigned people). This could be an opportunity to provide suggested people based on their availability, or somehow to make it easier to see people and quickly assign them to the project.
+
 **List People within Projects screen**  
 TBD. Some view for seeing the people that are assigned to a project on the Projects screen. Unsure if we just want the list of people or more details like their hours on a week by week basis for each project.  
 This feature needs more discovery to determine its usefulness.
