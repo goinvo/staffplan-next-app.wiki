@@ -19,3 +19,7 @@
 * If no actual data entry for 72 hours, all prior plan (proposed too?) hours will be copied into and saved as Actual hours.
 * End of week email with the plan as a reminder
 * A 1-click yes to confirm and use the plan hours for actual hours
+
+**List People within Projects screen**
+TBD. Some view for seeing the people that are assigned to a project on the Projects screen. Unsure if we just want the list of people or more details like their hours on a week by week basis for each project.  
+This feature needs more discovery to determine its usefulness.
