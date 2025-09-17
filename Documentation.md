@@ -62,11 +62,13 @@ Only available if the person has 0 Actual hours on the project.
 * Navigate to past or future weeks
 * New project
 * Add existing project
-
+* Toggle a project's status between proposed and plan for hours
+* A project has additional actions: Edit Project, Hide in My StaffPlan, Export CSV, Delete <my staffplan person> from this project (if no actual hours exist), Archive project for everyone 
 * Sort Client: alpha (note: this groups projects by client)
 * Sort Projects: alpha
 
 ### People
-
+* 
 
 ### Projects
+* 
