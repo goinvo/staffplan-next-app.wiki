@@ -79,7 +79,7 @@ Only available if the person has 0 Actual hours on the project.
 * Sort People: most covered (default), alpha (a-z by first name), alpha (z-a by first name), least covered
 
 ### Projects
-* View total hours across all projects (non-archived and archiveD) for the visible weeks (this is the bar charts at the top)
+* View total hours across all projects (non-archived and archived) for the visible weeks (this is the bar charts at the top)
 * View the total hours (proposed/plan + actual hours) for a project for the visible weeks, and their respective totals for all weeks
 * View target hours if applicable, and if applicable then display the delta hours as well
 * Navigate to past or future weeks
@@ -88,6 +88,19 @@ Only available if the person has 0 Actual hours on the project.
 * A project has additional actions: Edit Project, Hide in My StaffPlan / Show in My StaffPlan, Export CSV, Delete <my staffplan person> from this project (if no actual hours exist), Archive project for everyone / Unarchive project for everyone
 * Can navigate to a client or a project from the list
 * Sort Client: alpha (note: this groups projects by client)
+* Sort Projects: alpha
+
+### Projects for Individual Client
+* Edit client: client name
+* View total hours across all projects (non-archived and archived) for the visible weeks (this is the bar charts at the top)
+* View the total hours (proposed/plan + actual hours) for a project for the visible weeks, and their respective totals for all weeks
+* View target hours if applicable, and if applicable then display the delta hours as well
+* View archived projects
+* Navigate to past or future weeks
+* Current week should be visually highlighted
+* New project
+* A project has additional actions: Edit Project, Hide in My StaffPlan / Show in My StaffPlan, Export CSV, Delete <my staffplan person> from this project (if no actual hours exist), Archive project for everyone / Unarchive project for everyone
+* Can navigate to a project from the list
 * Sort Projects: alpha
 
 ### Individual Project
