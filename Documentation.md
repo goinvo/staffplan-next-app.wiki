@@ -50,3 +50,23 @@ Only available if the person has 0 Actual hours on the project.
 * Navigate to New Project is `n`
 * Navigate to past weeks is `left arrow`
 * Navigate to future weeks is `right arrow`
+
+## Features by Screen
+
+### My StaffPlan
+* View total hours across all non-hidden projects for the visible weeks
+* View total plan and actual hours across all hidden projects for the visible weeks
+* View proposed/plan and actual hours for a project for the visible weeks, and a total for all weeks
+* Edit proposed/plan and actual hours for a project for the visible weeks
+* Quick-fill ability for a weeks proposed/plan that will auto-fill for all future visible weeks
+* Navigate to past or future weeks
+* New project
+* Add existing project
+
+* Sort Client: alpha (note: this groups projects by client)
+* Sort Projects: alpha
+
+### People
+
+
+### Projects
