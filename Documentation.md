@@ -54,7 +54,7 @@ Only available if the person has 0 Actual hours on the project.
 ## Features by Screen
 
 ### My StaffPlan
-* View total hours across all non-hidden projects for the visible weeks
+* View total hours across all non-hidden projects for the visible weeks (this is the bar charts at the top)
 * View total plan and actual hours across all hidden projects for the visible weeks
 * View proposed/plan and actual hours for a project for the visible weeks, and a total for all weeks
 * Edit proposed/plan and actual hours for a project for the visible weeks
