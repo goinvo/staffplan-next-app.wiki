@@ -60,15 +60,23 @@ Only available if the person has 0 Actual hours on the project.
 * Edit proposed/plan and actual hours for a project for the visible weeks
 * Quick-fill ability for a weeks proposed/plan that will auto-fill for all future visible weeks
 * Navigate to past or future weeks
+* Current week should be visually highlighted
 * New project
 * Add existing project
 * Toggle a project's status between proposed and plan for hours
 * A project has additional actions: Edit Project, Hide in My StaffPlan, Export CSV, Delete <my staffplan person> from this project (if no actual hours exist), Archive project for everyone 
+* Can navigate to a client or a project from the list
 * Sort Client: alpha (note: this groups projects by client)
 * Sort Projects: alpha
 
 ### People
-* 
+* View total hours across all people (activated and deactivated) for the visible weeks (this is the bar charts at the top)
+* View active people for the organization
+* View deactivated people for the organization
+* Navigate to past or future weeks
+* Current week should be visually highlighted
+* Can navigate to a person from the list
+* Sort People: most covered (default), alpha (a-z by first name), alpha (z-a by first name), least covered
 
 ### Projects
 * 
