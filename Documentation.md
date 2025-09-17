@@ -91,4 +91,9 @@ Only available if the person has 0 Actual hours on the project.
 * Sort Projects: alpha
 
 ### Individual Project
-* 
+* Edit project: project name, client name, target hours, start date, end date, archive project for everyone
+
+* Navigate to past or future weeks
+* Current week should be visually highlighted
+* Can navigate to a person from the list
+* Sort People: alpha (a-z by first name, default), alpha (z-a by first name)
